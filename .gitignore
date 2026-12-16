@@ -1,1 +1,4 @@
 source/caviar3d/src/img/
+__pycache__/
+*.pyc
+.env*
